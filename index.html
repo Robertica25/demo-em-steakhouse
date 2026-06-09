@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eM Steakhouse — Carne maturată, foc viu, gust adevărat | București</title>
+<meta name="description" content="eM Steakhouse, Sector 4 București — steak-uri din carne maturată gătite pe foc viu, fructe de mare proaspete și vinuri alese. Rezervări la 0788 472 725.">
+<meta name="theme-color" content="#0d0a08">
+<link rel="canonical" href="https://emsteakhouse.ro">
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:title" content="eM Steakhouse — Carne maturată, foc viu, gust adevărat">
+<meta property="og:description" content="Steak-uri din carne maturată, fructe de mare proaspete și vinuri alese, în inima Bucureștiului.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://emsteakhouse.ro">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"Restaurant","name":"eM Steakhouse",
+  "servesCuisine":["Steakhouse","Seafood"],"priceRange":"$$$","telephone":"0788 472 725",
+  "url":"https://emsteakhouse.ro","image":"https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1200&q=80",
+  "address":{"@type":"PostalAddress","streetAddress":"Strada Piscului 16","addressLocality":"București","addressRegion":"Sector 4","addressCountry":"RO"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"60"}
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0a08; --bg-2:#14100b; --char:#1b1510; --char-2:#221a13;
+  --line:rgba(244,236,225,.10); --line-2:rgba(244,236,225,.18);
+  --ember:#e0742e; --ember-2:#f4953f; --ember-deep:#b8431a;
+  --ember-grad:linear-gradient(120deg,#f7a64a,#e0742e 55%,#b8431a);
+  --gold:#caa15a; --cream:#f4ece1; --muted:#ab9a8b; --muted-2:#7c6d60;
+  --fd:'Fraunces',Georgia,serif; --fb:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.6,.2,1); --container:1180px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+h1,h2,h3{font-family:var(--fd);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+.wrap{max-width:var(--container);margin-inline:auto;padding-inline:clamp(1.2rem,4vw,2.6rem)}
+.kicker{font-family:var(--fb);font-weight:600;font-size:.74rem;letter-spacing:.34em;text-transform:uppercase;color:var(--ember-2)}
+.serif-em{font-family:var(--fd);font-style:italic;color:var(--ember-2)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-family:var(--fb);font-weight:600;font-size:.95rem;
+  padding:1rem 1.9rem;border-radius:2px;transition:transform .25s var(--ease),box-shadow .3s,background .3s,color .3s,border-color .3s}
+.btn-ember{background:var(--ember);color:#160b04;box-shadow:0 14px 40px -12px rgba(224,116,46,.6)}
+.btn-ember:hover{transform:translateY(-2px);background:var(--ember-2);box-shadow:0 20px 50px -12px rgba(224,116,46,.75)}
+.btn-line{border:1px solid var(--line-2);color:var(--cream)}
+.btn-line:hover{border-color:var(--ember);color:var(--ember-2)}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:60;transition:.4s var(--ease)}
+header.solid{background:rgba(13,10,8,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;height:84px;gap:2rem}
+.logo{font-family:var(--fd);font-weight:600;font-size:1.4rem;letter-spacing:.02em;display:flex;align-items:center;gap:.5rem}
+.logo .e{color:var(--ember-2)}
+.nav-links{display:flex;gap:2.2rem;margin-left:auto;align-items:center}
+.nav-links a{font-size:.9rem;color:var(--muted);font-weight:500;transition:color .25s}
+.nav-links a:hover{color:var(--cream)}
+.nav-tel{font-family:var(--fd);font-weight:600;color:var(--cream);font-size:1rem}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line-2);border-radius:2px}
+.burger span{display:block;width:18px;height:1.5px;background:var(--cream);margin:4px auto;transition:.3s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+
+/* Hero — parallax */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0;
+  background:linear-gradient(180deg,rgba(13,10,8,.55),rgba(13,10,8,.35) 35%,rgba(13,10,8,.92)),
+  radial-gradient(60% 50% at 70% 30%,rgba(224,116,46,.18),transparent 60%),
+  #1b1510 url("https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1700&q=80");
+  background-size:cover;background-position:center;background-attachment:fixed}
+.hero-inner{position:relative;z-index:1;padding-bottom:clamp(3.5rem,8vw,7rem);padding-top:8rem}
+.hero .kicker{margin-bottom:1.4rem;display:block}
+.hero h1{font-size:clamp(2.8rem,8.5vw,7rem);font-weight:500;max-width:15ch;margin-bottom:1.6rem}
+.hero p{font-size:clamp(1.05rem,1.7vw,1.3rem);color:var(--cream);opacity:.86;max-width:44ch;margin-bottom:2.4rem}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.hero-rating{display:flex;align-items:center;gap:.7rem;color:var(--muted);font-size:.9rem;margin-left:.4rem}
+.hero-rating .st{color:var(--gold);letter-spacing:1px}
+.scrollcue{position:absolute;bottom:1.6rem;left:50%;transform:translateX(-50%);z-index:1;writing-mode:vertical-rl;
+  font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted-2);display:flex;align-items:center;gap:.8rem}
+.scrollcue::after{content:"";width:1px;height:42px;background:linear-gradient(var(--ember),transparent)}
+
+/* Intro */
+.intro{padding:clamp(4rem,9vw,8rem) 0;border-bottom:1px solid var(--line)}
+.intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.intro h2{font-size:clamp(1.8rem,3.6vw,2.9rem);font-weight:500}
+.intro p{color:var(--muted);font-size:1.1rem;line-height:1.8}
+.intro .lead{color:var(--cream);font-size:1.25rem;line-height:1.7;font-family:var(--fd);font-weight:400}
+
+/* Section heads */
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;margin-bottom:clamp(2.2rem,4vw,3.4rem);flex-wrap:wrap}
+.shead h2{font-size:clamp(2rem,4.5vw,3.4rem);font-weight:500}
+.shead .kicker{margin-bottom:1rem;display:block}
+
+/* Signature cuts */
+.cuts{padding:clamp(4rem,9vw,8rem) 0}
+.cut-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.cut{position:relative;border-radius:3px;overflow:hidden;aspect-ratio:3/4;display:flex;align-items:flex-end;
+  background:#1b1510;isolation:isolate}
+.cut .ph{position:absolute;inset:0;z-index:-1;background-size:cover;background-position:center;transition:transform .9s var(--ease)}
+.cut::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 30%,rgba(13,10,8,.92))}
+.cut:hover .ph{transform:scale(1.07)}
+.cut-body{padding:1.5rem}
+.cut h3{font-size:1.4rem;font-weight:500;margin-bottom:.3rem}
+.cut p{font-size:.86rem;color:var(--muted)}
+.cut .tag{font-family:var(--fb);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ember-2);margin-bottom:.6rem;display:block}
+.cut:first-child{grid-column:span 2;grid-row:span 1;aspect-ratio:auto}
+
+/* Parallax ambiance band */
+.band{position:relative;min-height:62vh;display:flex;align-items:center;overflow:hidden}
+.band-bg{position:absolute;inset:0;z-index:0;
+  background:linear-gradient(90deg,rgba(13,10,8,.9),rgba(13,10,8,.45)),
+  #1b1510 url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1700&q=80");
+  background-size:cover;background-position:center;background-attachment:fixed}
+.band-inner{position:relative;z-index:1;max-width:540px}
+.band h2{font-size:clamp(1.9rem,4vw,3rem);font-weight:500;margin-bottom:1.2rem}
+.band p{color:var(--cream);opacity:.85;font-size:1.1rem;margin-bottom:1.8rem}
+.band .meta{display:flex;gap:2.4rem;flex-wrap:wrap}
+.band .meta .v{font-family:var(--fd);font-size:2.2rem;font-weight:500;color:var(--ember-2)}
+.band .meta .l{font-size:.82rem;color:var(--muted)}
+
+/* Why */
+.why{padding:clamp(4rem,9vw,8rem) 0}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.why-item{border-top:1px solid var(--line-2);padding-top:1.5rem}
+.why-item .n{font-family:var(--fd);font-size:1rem;color:var(--ember-2);margin-bottom:1rem}
+.why-item h3{font-size:1.45rem;font-weight:500;margin-bottom:.6rem}
+.why-item p{color:var(--muted);font-size:.96rem}
+
+/* Reservation */
+.book{position:relative;padding:clamp(4rem,9vw,8rem) 0;background:
+  radial-gradient(60% 90% at 80% 0%,rgba(224,116,46,.16),transparent 60%),var(--bg-2);border-top:1px solid var(--line)}
+.book-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2.5rem,6vw,5rem);align-items:center}
+.book h2{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:500;margin-bottom:1.2rem}
+.book p{color:var(--muted);font-size:1.1rem;margin-bottom:2.2rem;max-width:40ch}
+.book .tel{font-family:var(--fd);font-size:clamp(2rem,4vw,2.8rem);font-weight:600;color:var(--cream);display:inline-block;margin-bottom:.4rem}
+.book .tel:hover{color:var(--ember-2)}
+.book-info{display:grid;gap:1.2rem}
+.book-info .row{display:flex;gap:1rem;align-items:flex-start;padding-bottom:1.2rem;border-bottom:1px solid var(--line)}
+.book-info .row:last-child{border:none}
+.book-info .k{font-family:var(--fb);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2);min-width:90px;padding-top:.2rem}
+.book-info .val{font-family:var(--fd);font-size:1.1rem;color:var(--cream)}
+.book-info .val span{display:block;font-family:var(--fb);font-size:.88rem;color:var(--muted)}
+
+/* Footer */
+footer{padding:3rem 0 2.5rem;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;align-items:center}
+.foot .logo{font-size:1.2rem}
+.foot small{color:var(--muted-2);font-size:.82rem}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+
+@media (max-width:1000px){
+  .intro-grid,.book-grid{grid-template-columns:1fr;gap:2.5rem}
+  .cut-grid{grid-template-columns:repeat(2,1fr)}.cut:first-child{grid-column:span 2}
+  .why-grid{grid-template-columns:1fr;gap:1.8rem}
+}
+@media (max-width:680px){
+  .hero-bg,.band-bg{background-attachment:scroll}
+  .nav-links{position:fixed;inset:84px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:rgba(13,10,8,.96);
+    backdrop-filter:blur(16px);border-bottom:1px solid var(--line);padding:1rem clamp(1.2rem,4vw,2.6rem) 1.6rem;
+    transform:translateY(-130%);transition:transform .4s var(--ease);margin-left:0}
+  .nav-links.open{transform:none}
+  .nav-links a{padding:1rem 0;border-bottom:1px solid var(--line);font-size:1.05rem}
+  .burger{display:block}.nav-tel{display:none}
+  .cut-grid{grid-template-columns:1fr}.cut:first-child{grid-column:1}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}.hero-bg,.band-bg{background-attachment:scroll}
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap nav">
+    <a href="#" class="logo"><span class="e">e</span>M Steakhouse</a>
+    <nav class="nav-links" id="nav">
+      <a href="#meniu">Semnătura</a>
+      <a href="#atmosfera">Atmosferă</a>
+      <a href="#despre">Despre</a>
+      <a href="tel:0788472725" class="nav-tel">0788 472 725</a>
+      <a href="#rezervare" class="btn btn-ember" style="padding:.7rem 1.3rem">Rezervă</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Meniu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <span class="kicker reveal">Steakhouse · Sector 4, București</span>
+    <h1 class="reveal d1">Carne maturată.<br>Foc viu. <span class="serif-em">Gust adevărat.</span></h1>
+    <p class="reveal d2">Bucăți alese, maturate cu răbdare și gătite pe jar, alături de fructe de mare proaspete și vinuri care le fac dreptate.</p>
+    <div class="hero-cta reveal d3">
+      <a href="#rezervare" class="btn btn-ember">Rezervă o masă</a>
+      <a href="tel:0788472725" class="btn btn-line">Sună: 0788 472 725</a>
+      <span class="hero-rating"><span class="st">★★★★</span> 4.3 pe Google</span>
+    </div>
+  </div>
+  <div class="scrollcue" aria-hidden="true">Descoperă</div>
+</section>
+
+<!-- INTRO -->
+<section id="despre" class="intro">
+  <div class="wrap intro-grid">
+    <div class="reveal"><span class="kicker">Filosofia noastră</span>
+      <h2>Mai puțină grabă.<br>Mai mult <span class="serif-em">gust</span>.</h2>
+    </div>
+    <div class="reveal d1">
+      <p class="lead">Credem că un steak bun nu se grăbește. Alegem carnea cu grijă, o lăsăm să se maturizeze și o trecem prin foc exact cât trebuie.</p>
+      <p style="margin-top:1.2rem">Restul vine de la sine: o atmosferă caldă, un pahar de vin potrivit și senzația că ai ajuns unde trebuie. La eM Steakhouse, fiecare seară e gândită ca o experiență, nu doar ca o masă.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE CUTS -->
+<section id="meniu" class="cuts">
+  <div class="wrap">
+    <div class="shead reveal">
+      <div><span class="kicker">Semnătura casei</span><h2>Preparate care merită drumul</h2></div>
+      <a href="#rezervare" class="btn btn-line">Vezi-le la masă</a>
+    </div>
+    <div class="cut-grid">
+      <article class="cut reveal">
+        <div class="ph" style="background-image:linear-gradient(120deg,rgba(184,67,26,.25),transparent),url('https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1100&q=80')"></div>
+        <div class="cut-body"><span class="tag">Vedeta</span><h3>Ribeye maturat</h3><p>Marmorare bogată, crustă perfectă pe jar. Servit cu unt de ierburi și sare de mare.</p></div>
+      </article>
+      <article class="cut reveal d1">
+        <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="cut-body"><span class="tag">Pentru doi</span><h3>Tomahawk</h3><p>Impresionant și suculent, de împărțit.</p></div>
+      </article>
+      <article class="cut reveal d2">
+        <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="cut-body"><span class="tag">Din mare</span><h3>Fructe de mare</h3><p>Proaspete, în fiecare zi.</p></div>
+      </article>
+      <article class="cut reveal">
+        <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="cut-body"><span class="tag">Lângă fiecare fel</span><h3>Vinuri alese</h3><p>O carte care le ridică pe toate.</p></div>
+      </article>
+      <article class="cut reveal d1">
+        <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1432139555190-58524dae6a55?auto=format&fit=crop&w=900&q=80')"></div>
+        <div class="cut-body"><span class="tag">Ocazii</span><h3>Evenimente private</h3><p>Spațiu dedicat pentru serile care contează.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PARALLAX AMBIANCE -->
+<section id="atmosfera" class="band">
+  <div class="band-bg" aria-hidden="true"></div>
+  <div class="wrap band-inner reveal">
+    <span class="kicker" style="display:block;margin-bottom:1rem">Atmosfera</span>
+    <h2>O seară care nu se grăbește nicăieri</h2>
+    <p>Lumină caldă, miros de jar, conversații care curg. Locul potrivit pentru o cină în doi, o reuniune sau o seară de business.</p>
+    <div class="meta">
+      <div><div class="v">4.3★</div><div class="l">Rating Google</div></div>
+      <div><div class="v">7/7</div><div class="l">Deschis zilnic</div></div>
+      <div><div class="v">Sector 4</div><div class="l">Strada Piscului 16</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why">
+  <div class="wrap">
+    <div class="shead reveal"><div><span class="kicker">De ce eM</span><h2>Detalii care se simt în farfurie</h2></div></div>
+    <div class="why-grid">
+      <div class="why-item reveal"><div class="n">01</div><h3>Carne maturată</h3><p>Selectăm și maturăm carnea pentru un gust profund și o textură pe care o ții minte.</p></div>
+      <div class="why-item reveal d1"><div class="n">02</div><h3>Gătit pe jar</h3><p>Focul viu dă crusta perfectă și aroma care face diferența între un steak bun și unul memorabil.</p></div>
+      <div class="why-item reveal d2"><div class="n">03</div><h3>Servire cu grijă</h3><p>Echipă atentă, recomandări sincere și ritmul potrivit al unei seri reușite.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="rezervare" class="book">
+  <div class="wrap book-grid">
+    <div class="reveal">
+      <span class="kicker">Rezervări</span>
+      <h2 style="margin-top:1rem">Rezervă o seară<br>memorabilă</h2>
+      <p>Sună-ne pentru o masă sau pentru un eveniment privat. Te așteptăm cu cele mai bune preparate.</p>
+      <a href="tel:0788472725" class="tel">0788 472 725</a>
+      <div><a href="tel:0788472725" class="btn btn-ember" style="margin-top:1.4rem">Sună pentru rezervare</a></div>
+    </div>
+    <div class="book-info reveal d1">
+      <div class="row"><span class="k">Adresă</span><span class="val">Strada Piscului 16<span>Sector 4, București</span></span></div>
+      <div class="row"><span class="k">Program</span><span class="val">Zilnic<span>Confirmă orele la rezervare</span></span></div>
+      <div class="row"><span class="k">Telefon</span><span class="val">0788 472 725<span>Rezervări &amp; evenimente</span></span></div>
+      <div class="row"><span class="k">Rating</span><span class="val">4.3 / 5<span>pe Google</span></span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a href="#" class="logo"><span class="e">e</span>M Steakhouse</a>
+    <small>Strada Piscului 16, Sector 4, București · 0788 472 725</small>
+    <small>© <span id="y">2026</span> eM Steakhouse</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var h=document.getElementById('header');
+  var s=function(){h.classList.toggle('solid',scrollY>40)};s();addEventListener('scroll',s,{passive:true});
+  var b=document.getElementById('burger'),n=document.getElementById('nav');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',String(o))});
+  Array.prototype.forEach.call(n.querySelectorAll('a'),function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false')})});
+  if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    Array.prototype.forEach.call(document.querySelectorAll('.reveal'),function(el){io.observe(el)});
+  }else{Array.prototype.forEach.call(document.querySelectorAll('.reveal'),function(el){el.classList.add('in')})}
+  document.getElementById('y').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
